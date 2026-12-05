@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:22:36.143940",
+  "generated_at": "2026-12-05T08:16:03.722117",
   "years": [
     "2026",
     "2027"
@@ -8,7 +8,7 @@
     "T",
     "S"
   ],
-  "schedule_count": 0,
+  "schedule_count": 150,
   "qualification_count": 613,
   "with_details": true,
   "detail_count": 551
